@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href = "calculator.css">
+  <title>Calculator</title>
+</head>
+<body>
+  <div id=calculator>
+    <input type="text" id="displayWindow" readonly>
+    <div id="button-container">
+      <button id="button" onclick="currentDisplay= ''; document.querySelector('#displayWindow').value=currentDisplay">C</button>
+      <button id="button" onclick="currentDisplay+='7'; document.querySelector('#displayWindow').value=currentDisplay">7</button>
+      <button id="button" onclick="currentDisplay+='8'; document.querySelector('#displayWindow').value=currentDisplay">8</button>
+      <button id="button" onclick="currentDisplay+='9'; document.querySelector('#displayWindow').value=currentDisplay">9</button>
+      <button id="button" onclick="currentDisplay+='*'; document.querySelector('#displayWindow').value=currentDisplay">*</button>
+      <button id="button" onclick="currentDisplay+='4'; document.querySelector('#displayWindow').value=currentDisplay">4</button>
+      <button id="button" onclick="currentDisplay+='5'; document.querySelector('#displayWindow').value=currentDisplay">5</button>
+      <button id="button" onclick="currentDisplay+='6'; document.querySelector('#displayWindow').value=currentDisplay">6</button>
+      <button id="button" onclick="currentDisplay+='-'; document.querySelector('#displayWindow').value=currentDisplay">-</button>
+      <button id="button" onclick="currentDisplay+='1'; document.querySelector('#displayWindow').value=currentDisplay">1</button>
+      <button id="button" onclick="currentDisplay+='2'; document.querySelector('#displayWindow').value=currentDisplay">2</button>
+      <button id="button" onclick="currentDisplay+='3'; document.querySelector('#displayWindow').value=currentDisplay">3</button>
+      <button id="button" onclick="currentDisplay+='+'; document.querySelector('#displayWindow').value=currentDisplay">+</button>
+      <button id="button" onclick="currentDisplay+='0'; document.querySelector('#displayWindow').value=currentDisplay">0</button>
+      <button id="button" onclick="currentDisplay+='.'; document.querySelector('#displayWindow').value=currentDisplay">.</button>
+      <button id="button" onclick="currentDisplay=eval(currentDisplay); document.querySelector('#displayWindow').value=currentDisplay">=</button>
+    </div>
+  </div>
+  <script>
+    let currentDisplay='';
+    document.querySelector('#displayWindow').value=currentDisplay
+  </script>
+</body>
+</html>
